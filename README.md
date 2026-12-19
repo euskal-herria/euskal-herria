@@ -3,10 +3,10 @@
 Source - https://stackoverflow.com/a
 Posted by kdbanman, modified by community. See post 'Timeline' for change history
 Retrieved 2026-01-10, License - CC BY-SA 4.0
-<p align="center">
-$\small\color{Green}{\textsf{Txapela buruan eta ibili munduan}}$
-</p>
 -->
+<p align="center">
+$\small\color{Green}{\textsf{Txapela buruan eta ibili munduan!}}$
+</p>
 
 <p align="center">
 <kbd>
